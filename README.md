@@ -4,7 +4,7 @@ Site portfolio personnel, une seule page (single-page), présentant mon profil
 d'étudiant en BUT Informatique à l'IUT de Laval : projets, technologies,
 expérience et contact.
 
-🔗 En ligne : https://picko13.github.io/
+🔗 En ligne : https://amaury-bernard.github.io/
 
 ## Structure
 
