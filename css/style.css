@@ -1,6 +1,5 @@
 /* ============================================
    Amaury Bernard — Portfolio
-   Dark, Figma-inspired identity
    ============================================ */
 
 :root{
@@ -303,7 +302,7 @@ img,svg{ display:block; max-width:100%; }
     letter-spacing:-.01em;
     margin:0 0 18px;
 }
-.hero-title .ghost{ color:var(--ink-faint); }
+.hero-title .ghost{ color:var(--ink-faint); display:block; }
 .hero-intro{
     max-width:480px;
     color:var(--ink-soft);
@@ -567,6 +566,13 @@ img,svg{ display:block; max-width:100%; }
     margin:0;
 }
 
+.internship-card p.internship-desc{
+    font-family:var(--font-body);
+    font-size:14.5px;
+    max-width:56ch;
+    margin:4px 0 14px;
+}
+
 /* ---------------- TECHNOLOGIES (4 columns, real logos with fallback) ---------------- */
 .tech-columns{
     display:grid;
@@ -597,24 +603,17 @@ img,svg{ display:block; max-width:100%; }
     font-weight:500;
     color:var(--ink);
 }
-/* icon badge: a hand-drawn fallback icon sits underneath; the real brand
-   logo (fetched from the Simple Icons CDN) loads on top and, if it loads
-   successfully, hides the fallback — see js/main.js */
+/* icon badge: real brand logos stored locally in images/logos/ */
 .tool-icon-wrap{
-    position:relative;
     flex:0 0 40px;
     width:40px; height:40px;
     border-radius:var(--radius-sm);
+    background:#F5F2EF;
     display:flex; align-items:center; justify-content:center;
-    overflow:hidden;
 }
-.tool-icon-fallback{ position:relative; }
-.tool-icon-real{
-    position:absolute; inset:0;
-    margin:auto;
-    width:22px; height:22px;
+.tool-icon-logo{
+    width:24px; height:24px;
     object-fit:contain;
-    display:none;
 }
 
 /* ---------------- CONTACT ---------------- */

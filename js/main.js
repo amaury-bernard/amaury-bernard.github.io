@@ -50,11 +50,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // we reveal it and hide the placeholder that sits right before it in
     // the markup. If it 404s, nothing happens and the placeholder stays.
     document.querySelectorAll('[data-fallback-img]').forEach((img) => {
-        img.addEventListener('load', () => {
+        const show = () => {
             img.style.display = 'block';
             const placeholder = img.previousElementSibling;
             if (placeholder) placeholder.style.display = 'none';
-        });
+        };
+        // the image may already be loaded (e.g. from cache) before this runs
+        if (img.complete && img.naturalWidth > 0) show();
+        else img.addEventListener('load', show);
     });
 
     // ---- Contact form -> mailto ----

@@ -18,7 +18,7 @@
         <a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4"/></svg><span class="nav-label">À propos</span></a>
         <a href="#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><span class="nav-label">Projets</span></a>
         <a href="#technologies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="nav-label">Technologies</span></a>
-        <a href="#experience"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg><span class="nav-label">Expérience</span></a>
+        <a href="#stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg><span class="nav-label">Stage</span></a>
         <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 6l9 7 9-7"/></svg><span class="nav-label">Contact</span></a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span></button>
@@ -28,7 +28,7 @@
     <a href="#about">À propos</a>
     <a href="#projects">Projets</a>
     <a href="#technologies">Technologies</a>
-    <a href="#experience">Expérience</a>
+    <a href="#stage">Stage</a>
     <a href="#contact">Contact</a>
 </div>
 
@@ -44,10 +44,10 @@
                 </div>
                 <div>
                     <p class="profile-name">Amaury Bernard</p>
-                    <p class="profile-pitch"><a href="assets/cv.pdf" class="cv-link" download>Télécharger mon CV ↓</a></p>
+                    <p class="profile-pitch"><a href="assets/cv.pdf" class="cv-link" download="CV_Amaury_Bernard.pdf">Télécharger mon CV ↓</a></p>
                 </div>
                 <div class="profile-meta">
-                    <div><dt>Âge</dt><dd>18 ans</dd></div>
+                    <div><dt>Âge</dt><dd>19 ans</dd></div>
                     <div><dt>Formation</dt><dd>BUT Informatique</dd></div>
                     <div><dt>École</dt><dd>IUT de Laval</dd></div>
                     <div><dt>Niveau</dt><dd>BAC+2</dd></div>
@@ -71,7 +71,7 @@
                     <h1 class="hero-title"><span class="solid">DÉVELOPPEUR</span><span class="ghost">INFORMATIQUE</span></h1>
                 </div>
                 <p class="hero-intro">Étudiant en BUT Informatique à l'IUT de Laval, je m'intéresse au développement logiciel, au développement web et à la conception d'applications.</p>
-                <p class="hero-internship">À la recherche d'un stage développeur — 12 avril → 4 juin 2027</p>
+                <p class="hero-internship">À la recherche d'un stage développeur à partir du 12 avril 2027</p>
 
                 <div class="hero-ctas">
                     <a href="#projects" class="btn btn-primary">Voir mes projets</a>
@@ -82,19 +82,6 @@
                     <div class="stat"><b>2</b><span>Années de formation</span></div>
                     <div class="stat"><b>3</b><span>Projets réalisés</span></div>
                     <div class="stat"><b>8</b><span>Technologies pratiquées</span></div>
-                </div>
-
-                <div class="highlight-row">
-                    <a href="#technologies" class="highlight-card card-orange">
-                        <svg class="highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>
-                        <span class="highlight-text">PHP, Symfony, Java, SQL</span>
-                        <span class="highlight-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-                    </a>
-                    <a href="#projects" class="highlight-card card-lime">
-                        <svg class="highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg>
-                        <span class="highlight-text">Projets académiques &amp; personnels</span>
-                        <span class="highlight-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-                    </a>
                 </div>
             </section>
 
@@ -170,57 +157,52 @@
                         <div class="tech-col-head">Langages</div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#777BB4;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M8 4L3 12l5 8M16 4l5 8-5 8"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/php/ffffff" alt="Logo PHP">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/php.svg" alt="Logo PHP" loading="lazy">
                             </div>
                             <span class="tech-item-name">PHP</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#E76F00;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M5 9h13v5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9z"/><path d="M18 10.5h1.5a2 2 0 0 1 0 4H18"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/openjdk/ffffff" alt="Logo Java (OpenJDK)">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/java.svg" alt="Logo Java" loading="lazy">
                             </div>
                             <span class="tech-item-name">Java</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#3776AB;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="9" cy="8" r="3"/><circle cx="15" cy="16" r="3"/><path d="M9 11v1a3 3 0 0 0 3 3h3M15 13v-1a3 3 0 0 0-3-3H9"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/python/ffffff" alt="Logo Python">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/python.svg" alt="Logo Python" loading="lazy">
                             </div>
                             <span class="tech-item-name">Python</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#283593;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="8"/><path d="M15.5 9.5a4.5 4.5 0 1 0 0 5"/></svg>
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/c.svg" alt="Logo C" loading="lazy">
                             </div>
                             <span class="tech-item-name">C</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#E44D26;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M8 4L3 12l5 8M16 4l5 8-5 8"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/html5/ffffff" alt="Logo HTML5">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/html.svg" alt="Logo HTML" loading="lazy">
                             </div>
                             <span class="tech-item-name">HTML</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#2965F1;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M4 4h16l-1.5 15L12 21l-6.5-2L4 4z"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/css3/ffffff" alt="Logo CSS3">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/css.svg" alt="Logo CSS" loading="lazy">
                             </div>
                             <span class="tech-item-name">CSS</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#00618A;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/sql.svg" alt="Logo SQL" loading="lazy">
                             </div>
-                            <span class="tech-item-name">SQL / T-SQL</span>
+                            <span class="tech-item-name">SQL</span>
                         </div>
                     </div>
 
@@ -229,64 +211,57 @@
                         <div class="tech-col-head">IDE &amp; logiciels</div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#007ACC;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="3" y="4.5" width="18" height="14" rx="2"/><path d="M8.5 10L6.5 12l2 2M15.5 10l2 2-2 2"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/visualstudiocode/ffffff" alt="Logo Visual Studio Code">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/vscode.svg" alt="Logo VS Code" loading="lazy">
                             </div>
                             <span class="tech-item-name">VS Code</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#2C2255;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.4"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/eclipseide/ffffff" alt="Logo Eclipse IDE">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/eclipse.svg" alt="Logo Eclipse" loading="lazy">
                             </div>
                             <span class="tech-item-name">Eclipse</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#FE315D;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/intellijidea/ffffff" alt="Logo IntelliJ IDEA">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/intellij.svg" alt="Logo IntelliJ IDEA" loading="lazy">
                             </div>
                             <span class="tech-item-name">IntelliJ IDEA</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#21A366;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.5h16M9.5 9.5V20"/></svg>
+                            <div class="tool-icon-wrap">
+                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#151312" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.5h16M9.5 9.5V20"/></svg>
                             </div>
                             <span class="tech-item-name">SceneBuilder</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#A91D22;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="4" y="4" width="16" height="6" rx="1.4"/><rect x="4" y="14" width="16" height="6" rx="1.4"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/microsoftsqlserver/ffffff" alt="Logo Microsoft SQL Server">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/mssql.svg" alt="Logo SQL Server" loading="lazy">
                             </div>
-                            <span class="tech-item-name">MS SQL</span>
+                            <span class="tech-item-name">SQL Server</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#6C78AF;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/phpmyadmin/ffffff" alt="Logo phpMyAdmin">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/phpmyadmin.svg" alt="Logo PhpMyAdmin" loading="lazy">
                             </div>
                             <span class="tech-item-name">PhpMyAdmin</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#F1502F;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 8v8M6 12h6a4 4 0 0 0 4-4"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/git/ffffff" alt="Logo Git">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/mongodb.svg" alt="Logo MongoDB" loading="lazy">
                             </div>
-                            <span class="tech-item-name">Git</span>
+                            <span class="tech-item-name">MongoDB</span>
                         </div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#151312; border:1px solid var(--line);">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="8"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/github/ffffff" alt="Logo GitHub">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/github.svg" alt="Logo GitHub" loading="lazy">
                             </div>
                             <span class="tech-item-name">GitHub</span>
                         </div>
@@ -297,9 +272,8 @@
                         <div class="tech-col-head">Framework</div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#151312; border:1px solid var(--line);">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="7"/><path d="M9.5 9.5c1-1 4-1 5 0s1 4 0 5-4 1-5 0"/></svg>
-                                <img class="tool-icon-real" data-fallback-img src="https://cdn.simpleicons.org/symfony/ffffff" alt="Logo Symfony">
+                            <div class="tool-icon-wrap">
+                                <img class="tool-icon-logo" src="images/logos/symfony.svg" alt="Logo Symfony" loading="lazy">
                             </div>
                             <span class="tech-item-name">Symfony</span>
                         </div>
@@ -310,8 +284,8 @@
                         <div class="tech-col-head">Langues</div>
 
                         <div class="tech-item">
-                            <div class="tool-icon-wrap" style="background:#333;">
-                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.3 3.5 5 3.5 8s-1.3 5.7-3.5 8c-2.2-2.3-3.5-5-3.5-8s1.3-5.7 3.5-8z"/></svg>
+                            <div class="tool-icon-wrap">
+                                <svg class="tool-icon-fallback" viewBox="0 0 24 24" fill="none" stroke="#151312" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.3 3.5 5 3.5 8s-1.3 5.7-3.5 8c-2.2-2.3-3.5-5-3.5-8s1.3-5.7 3.5-8z"/></svg>
                             </div>
                             <span class="tech-item-name">Anglais — Intermédiaire</span>
                         </div>
@@ -320,29 +294,18 @@
                 </div>
             </section>
 
-            <!-- EXPERIENCE -->
-            <section id="experience" class="section reveal" style="border-top:1px solid var(--line);">
+            <!-- STAGE -->
+            <section id="stage" class="section reveal" style="border-top:1px solid var(--line);">
                 <div class="section-top">
-                    <h2 class="ghost-title"><span class="solid">MON</span><span class="ghost">EXPÉRIENCE</span></h2>
-                </div>
-                <div class="list-cards">
-                    <div class="list-card">
-                        <div class="time-card" style="flex:1;">
-                            <div class="time-date">Projet<br>académique</div>
-                            <div class="list-body">
-                                <h3 class="list-title" style="font-size:19px;">Conception &amp; développement de base de données</h3>
-                                <p class="list-sub">Conception et modélisation d'une base de données, réalisation de MCD et MLD, requêtage SQL et utilisation de MS SQL.</p>
-                                <div class="list-tags"><span>MCD</span><span>MLD</span><span>SQL</span><span>MS SQL</span></div>
-                            </div>
-                        </div>
-                    </div>
+                    <h2 class="ghost-title"><span class="solid">RECHERCHE</span><span class="ghost">DE STAGE</span></h2>
                 </div>
 
                 <div class="internship-card">
                     <div>
-                        <div class="eyebrow" style="margin-bottom:8px; color:var(--orange);">À la recherche d'un stage</div>
-                        <h4>Stage développeur — BUT+2 Informatique</h4>
-                        <p>12 avril 2027 → 4 juin 2027</p>
+                        <div class="eyebrow" style="margin-bottom:8px; color:var(--orange);">Disponible à partir du 12 avril 2027</div>
+                        <h4>Stage dans le domaine de l'informatique</h4>
+                        <p class="internship-desc">Étudiant en deuxième année de BUT Informatique à l'IUT de Laval, je recherche un stage dans le domaine de l'informatique à partir du 12 avril 2027.</p>
+                        <div class="list-tags"><span>Développement web</span><span>Développement logiciel</span><span>Bases de données</span></div>
                     </div>
                     <a href="#contact" class="btn btn-primary">Me contacter</a>
                 </div>
@@ -351,7 +314,7 @@
             <!-- CONTACT -->
             <section id="contact" class="section reveal" style="border-top:1px solid var(--line);">
                 <h2 class="ghost-title"><span class="solid">TRAVAILLONS</span><span class="ghost">ENSEMBLE</span></h2>
-                <p class="contact-lede">Je suis ouvert à échanger sur des opportunités de stage et d'alternance.</p>
+                <p class="contact-lede">Je suis ouvert à échanger sur des opportunités de stage.</p>
 
                 <div class="contact-grid">
                     <div class="contact-info">
@@ -363,23 +326,6 @@
                             <dt>Portfolio</dt><dd class="placeholder">[ lien portfolio ]</dd>
                         </dl>
                     </div>
-
-                    <form id="contactForm">
-                        <div class="field">
-                            <label for="cf-name">Nom</label>
-                            <input id="cf-name" name="name" type="text" placeholder="Votre nom" required>
-                        </div>
-                        <div class="field">
-                            <label for="cf-email">Email</label>
-                            <input id="cf-email" name="email" type="email" placeholder="vous@email.com" required>
-                        </div>
-                        <div class="field">
-                            <label for="cf-message">Message</label>
-                            <textarea id="cf-message" name="message" rows="5" placeholder="Votre message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Envoyer le message</button>
-                        <p class="form-note">Ouvre votre messagerie avec le message pré-rempli, à destination de amaury.bernard15@gmail.com.</p>
-                    </form>
                 </div>
             </section>
 
