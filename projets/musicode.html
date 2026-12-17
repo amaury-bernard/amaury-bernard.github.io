@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musicode — Amaury Bernard</title>
+    <meta name="description" content="Application web en PHP et MySQL de gestion de musiques avec comptes utilisateurs, réalisée en équipe de 3.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/favicon.ico">
+</head>
+<body>
+
+<div class="nav-shell">
+    <nav class="nav-pill" aria-label="Navigation principale">
+        <a href="../index.html#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11L12 4l8 7"/><path d="M6 10v9a1 1 0 0 0 1 1h4v-6h2v6h4a1 1 0 0 0 1-1v-9"/></svg><span class="nav-label">Accueil</span></a>
+        <a href="../index.html#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4"/></svg><span class="nav-label">À propos</span></a>
+        <a href="../index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><span class="nav-label">Projets</span></a>
+        <a href="../index.html#technologies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="nav-label">Technologies</span></a>
+        <a href="../index.html#stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg><span class="nav-label">Stage</span></a>
+        <a href="../index.html#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 6l9 7 9-7"/></svg><span class="nav-label">Contact</span></a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+</div>
+<div class="mobile-panel" id="mobilePanel">
+    <a href="../index.html#home">Accueil</a>
+    <a href="../index.html#about">À propos</a>
+    <a href="../index.html#projects">Projets</a>
+    <a href="../index.html#technologies">Technologies</a>
+    <a href="../index.html#stage">Stage</a>
+    <a href="../index.html#contact">Contact</a>
+</div>
+
+<main class="wrap project-page">
+
+    <a class="back-link" href="../index.html#projects">← Retour aux projets</a>
+
+    <header class="project-hero">
+        <h1 class="ghost-title"><span class="solid">MUSICODE</span><span class="ghost">APPLICATION WEB</span></h1>
+        <dl class="project-facts">
+                <div><dt>Cadre</dt><dd>Projet scolaire</dd></div>
+                <div><dt>Équipe</dt><dd>3 personnes</dd></div>
+                <div><dt>Type</dt><dd>Application web</dd></div>
+                <div><dt>Langage</dt><dd>PHP</dd></div>
+        </dl>
+    </header>
+
+    <section class="gallery" aria-label="Captures d'écran">
+            <figure class="shot shot-big">
+                <div class="shot-ph"><span>Capture d'écran à venir</span><code>images/projets/musicode-1.png</code></div>
+                <img src="../images/projets/musicode-1.png" alt="Page d'accueil de Musicode" class="shot-img" data-fallback-img>
+            </figure>
+            <figure class="shot">
+                <div class="shot-ph"><span>Capture d'écran à venir</span><code>images/projets/musicode-2.png</code></div>
+                <img src="../images/projets/musicode-2.png" alt="Bibliothèque personnelle avec les notes" class="shot-img" data-fallback-img>
+            </figure>
+            <figure class="shot">
+                <div class="shot-ph"><span>Capture d'écran à venir</span><code>images/projets/musicode-3.png</code></div>
+                <img src="../images/projets/musicode-3.png" alt="Formulaire d'ajout d'une musique" class="shot-img" data-fallback-img>
+            </figure>
+    </section>
+
+    <div class="project-body">
+        <section class="p-block">
+            <h2 class="p-heading">L'objectif</h2>
+            <p class="p-text">Développer un site web dynamique de gestion de musiques, où chaque utilisateur possède un compte et sa propre bibliothèque. Le projet visait à mettre en pratique le développement web côté serveur : architecture MVC, base de données relationnelle, gestion des sessions et sécurité des comptes.</p>
+        </section>
+
+        <section class="p-block">
+            <h2 class="p-heading">Fonctionnalités</h2>
+            <ul class="p-list">
+                    <li>Inscription et connexion, avec des mots de passe hachés (<code>password_hash</code>)</li>
+                    <li>Catalogue de musiques, avec une page de détail pour chaque titre</li>
+                    <li>Ajout de musiques : titre, artiste, album et durée</li>
+                    <li>Bibliothèque personnelle, avec une note pour chaque musique</li>
+                    <li>Page « Mon compte » et déconnexion</li>
+                    <li>Mise en ligne automatique du site à chaque push sur GitHub</li>
+            </ul>
+        </section>
+
+        <section class="p-block">
+            <h2 class="p-heading">Technologies utilisées</h2>
+            <ul class="p-techs">
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/php.svg" alt="" loading="lazy"></div>
+                        <div><b>PHP</b><span>Logique côté serveur, gestion des sessions et des formulaires.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/mysql.svg" alt="" loading="lazy"></div>
+                        <div><b>MySQL &amp; PDO</b><span>Base de données, avec des requêtes préparées contre les injections SQL.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><span class="tool-icon-text">MVC</span></div>
+                        <div><b>Architecture MVC</b><span>Séparation du code en modèles, vues et contrôleurs.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/html.svg" alt="" loading="lazy"></div>
+                        <div><b>HTML &amp; CSS</b><span>Structure et mise en forme des pages.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/composer.svg" alt="" loading="lazy"></div>
+                        <div><b>Composer &amp; phpdotenv</b><span>Gestion des dépendances, identifiants de la base dans un fichier .env.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/githubactions.svg" alt="" loading="lazy"></div>
+                        <div><b>GitHub Actions</b><span>Vérification du code PHP et déploiement automatique par FTPS.</span></div>
+                    </li>
+            </ul>
+        </section>
+
+        <div class="project-actions">
+            <a href="https://github.com/amaury-bernard/td22_3_musicode" class="btn btn-primary" target="_blank" rel="noopener">Voir le code sur GitHub</a>
+            <a href="../index.html#projects" class="btn btn-ghost">Retour aux projets</a>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">Amaury Bernard</div>
+                <div>BUT Informatique<br>IUT de Laval</div>
+            </div>
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">Email</div>
+                <div><a href="mailto:amaury.bernard15@gmail.com">amaury.bernard15@gmail.com</a></div>
+            </div>
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">GitHub</div>
+                <div>[ lien GitHub ]</div>
+            </div>
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">LinkedIn</div>
+                <div>[ lien LinkedIn ]</div>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 Amaury Bernard</div>
+    </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

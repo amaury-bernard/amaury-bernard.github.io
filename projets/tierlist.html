@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Tier List — Amaury Bernard</title>
+    <meta name="description" content="Application de bureau en Java et JavaFX pour créer des tier lists, réalisée en équipe de 4 dans le cadre de mes études.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" href="../images/favicon.ico">
+</head>
+<body>
+
+<div class="nav-shell">
+    <nav class="nav-pill" aria-label="Navigation principale">
+        <a href="../index.html#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 11L12 4l8 7"/><path d="M6 10v9a1 1 0 0 0 1 1h4v-6h2v6h4a1 1 0 0 0 1-1v-9"/></svg><span class="nav-label">Accueil</span></a>
+        <a href="../index.html#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4"/></svg><span class="nav-label">À propos</span></a>
+        <a href="../index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg><span class="nav-label">Projets</span></a>
+        <a href="../index.html#technologies"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="nav-label">Technologies</span></a>
+        <a href="../index.html#stage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="1.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/></svg><span class="nav-label">Stage</span></a>
+        <a href="../index.html#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 6l9 7 9-7"/></svg><span class="nav-label">Contact</span></a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+</div>
+<div class="mobile-panel" id="mobilePanel">
+    <a href="../index.html#home">Accueil</a>
+    <a href="../index.html#about">À propos</a>
+    <a href="../index.html#projects">Projets</a>
+    <a href="../index.html#technologies">Technologies</a>
+    <a href="../index.html#stage">Stage</a>
+    <a href="../index.html#contact">Contact</a>
+</div>
+
+<main class="wrap project-page">
+
+    <a class="back-link" href="../index.html#projects">← Retour aux projets</a>
+
+    <header class="project-hero">
+        <h1 class="ghost-title"><span class="solid">TIER LIST</span><span class="ghost">APPLICATION</span></h1>
+        <dl class="project-facts">
+                <div><dt>Cadre</dt><dd>Projet scolaire</dd></div>
+                <div><dt>Équipe</dt><dd>4 personnes</dd></div>
+                <div><dt>Type</dt><dd>Application de bureau</dd></div>
+                <div><dt>Langage</dt><dd>Java</dd></div>
+        </dl>
+    </header>
+
+    <section class="gallery" aria-label="Captures d'écran">
+            <figure class="shot shot-big">
+                <div class="shot-ph"><span>Capture d'écran à venir</span><code>images/projets/tierlist-1.png</code></div>
+                <img src="../images/projets/tierlist-1.png" alt="Écran principal de l'application Tier List" class="shot-img" data-fallback-img>
+            </figure>
+            <figure class="shot">
+                <div class="shot-ph"><span>Capture d'écran à venir</span><code>images/projets/tierlist-2.png</code></div>
+                <img src="../images/projets/tierlist-2.png" alt="Recherche de jeux vidéo avec l'API RAWG" class="shot-img" data-fallback-img>
+            </figure>
+            <figure class="shot">
+                <div class="shot-ph"><span>Capture d'écran à venir</span><code>images/projets/tierlist-3.png</code></div>
+                <img src="../images/projets/tierlist-3.png" alt="Thème clair ou export de la tier list" class="shot-img" data-fallback-img>
+            </figure>
+    </section>
+
+    <div class="project-body">
+        <section class="p-block">
+            <h2 class="p-heading">L'objectif</h2>
+            <p class="p-text">Concevoir une application de bureau qui permet de créer ses propres tier lists, c'est-à-dire des classements par niveaux (S, A, B…), et de les manipuler de façon simple et intuitive. Le projet était centré sur la conception d'interfaces homme-machine (IHM) : ergonomie, retours visuels pour l'utilisateur et code bien organisé.</p>
+        </section>
+
+        <section class="p-block">
+            <h2 class="p-heading">Fonctionnalités</h2>
+            <ul class="p-list">
+                    <li>Créer, renommer et supprimer des tier lists, et modifier leurs niveaux</li>
+                    <li>Placer et déplacer les éléments par glisser-déposer</li>
+                    <li>Rechercher des jeux vidéo avec l'API RAWG et importer leur image</li>
+                    <li>Sauvegarder les tier lists en JSON, et les importer ou les exporter en fichier <code>.tl</code></li>
+                    <li>Exporter une tier list sous forme d'image</li>
+                    <li>Choisir entre un thème clair et un thème sombre</li>
+            </ul>
+        </section>
+
+        <section class="p-block">
+            <h2 class="p-heading">Technologies utilisées</h2>
+            <ul class="p-techs">
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/java.svg" alt="" loading="lazy"></div>
+                        <div><b>Java</b><span>Langage principal, programmation orientée objet.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><span class="tool-icon-text">FX</span></div>
+                        <div><b>JavaFX &amp; FXML</b><span>Interface graphique : vues décrites en FXML et mises en forme en CSS.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><span class="tool-icon-text">MVC</span></div>
+                        <div><b>Architecture MVC</b><span>Séparation du code en modèles, vues et contrôleurs.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><span class="tool-icon-text">API</span></div>
+                        <div><b>API RAWG</b><span>Requêtes HTTP pour rechercher des jeux et récupérer leurs images.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/json.svg" alt="" loading="lazy"></div>
+                        <div><b>Jackson (JSON)</b><span>Lecture et écriture des sauvegardes au format JSON.</span></div>
+                    </li>
+                    <li class="p-tech">
+                        <div class="tool-icon-wrap"><img class="tool-icon-logo" src="../images/logos/maven.svg" alt="" loading="lazy"></div>
+                        <div><b>Maven</b><span>Gestion des dépendances et compilation du projet.</span></div>
+                    </li>
+            </ul>
+        </section>
+
+        <div class="project-actions">
+            <a href="https://github.com/furzere345/Ihm_Tierlist" class="btn btn-primary" target="_blank" rel="noopener">Voir le code sur GitHub</a>
+            <a href="../index.html#projects" class="btn btn-ghost">Retour aux projets</a>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">Amaury Bernard</div>
+                <div>BUT Informatique<br>IUT de Laval</div>
+            </div>
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">Email</div>
+                <div><a href="mailto:amaury.bernard15@gmail.com">amaury.bernard15@gmail.com</a></div>
+            </div>
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">GitHub</div>
+                <div>[ lien GitHub ]</div>
+            </div>
+            <div class="footer-col">
+                <div class="eyebrow" style="margin-bottom:8px;">LinkedIn</div>
+                <div>[ lien LinkedIn ]</div>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2026 Amaury Bernard</div>
+    </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

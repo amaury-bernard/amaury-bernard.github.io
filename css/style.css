@@ -465,6 +465,15 @@ img,svg{ display:block; max-width:100%; }
     transition:background .2s ease, border-color .2s ease;
 }
 .list-card:hover{ background:var(--bg-panel-strong); border-color:rgba(255,255,255,0.16); }
+a.list-card{ color:inherit; text-decoration:none; }
+a.list-card:hover .list-arrow{ color:var(--ink); border-color:var(--orange); }
+.list-desc{
+    color:var(--ink-soft);
+    font-size:14px;
+    line-height:1.55;
+    max-width:64ch;
+    margin:0 0 12px;
+}
 .list-thumb-wrap{
     position:relative;
     flex:0 0 88px;
@@ -571,6 +580,119 @@ img,svg{ display:block; max-width:100%; }
     font-size:14.5px;
     max-width:56ch;
     margin:4px 0 14px;
+}
+
+/* ---------------- PROJECT DETAIL PAGES (projets/*.html) ---------------- */
+.project-page{ max-width:960px; padding-top:48px; padding-bottom:96px; }
+.back-link{
+    display:inline-block;
+    font-family:var(--font-label);
+    font-size:13px;
+    color:var(--ink-soft);
+    margin-bottom:40px;
+}
+.back-link:hover{ color:var(--orange); }
+.project-hero{ margin-bottom:40px; }
+.project-hero .eyebrow{ margin-bottom:14px; }
+.project-hero .ghost-title{ margin:0 0 28px; }
+.project-facts{
+    display:grid;
+    grid-template-columns:repeat(4, minmax(0,1fr));
+    gap:12px;
+    margin:0;
+}
+.project-facts div{
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius-md);
+    padding:12px 14px;
+}
+.project-facts dt{
+    font-family:var(--font-label);
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-bottom:4px;
+}
+.project-facts dd{ margin:0; font-size:14.5px; font-weight:500; }
+
+/* gallery: one big screenshot on top, two smaller ones below */
+.gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin:0 0 64px;
+}
+.shot{
+    position:relative;
+    margin:0;
+    aspect-ratio:16 / 10;
+    border-radius:var(--radius-lg);
+    overflow:hidden;
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+}
+.shot-big{ grid-column:1 / -1; aspect-ratio:16 / 9; }
+.shot-ph{
+    position:absolute; inset:0;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:6px; padding:16px; text-align:center;
+    color:var(--ink-soft); font-size:13px;
+}
+.shot-ph code{ font-size:11.5px; opacity:.7; }
+.shot-img{
+    position:absolute; inset:0;
+    width:100%; height:100%;
+    object-fit:cover;
+    display:none;
+}
+
+/* text blocks under the gallery */
+.project-body{ max-width:760px; }
+.p-block{ margin-bottom:48px; }
+.p-heading{
+    font-family:var(--font-display);
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--orange);
+    margin:0 0 14px;
+}
+.p-text{ margin:0; font-size:17px; line-height:1.7; color:var(--ink); }
+.p-list{ margin:0; padding:0; list-style:none; display:grid; gap:10px; }
+.p-list li{ position:relative; padding-left:22px; color:var(--ink); }
+.p-list li::before{
+    content:""; position:absolute; left:0; top:.7em;
+    width:8px; height:8px; border-radius:2px; background:var(--lime);
+}
+.p-list code, .p-text code{ font-size:.9em; color:var(--ink-soft); }
+.p-techs{
+    margin:0; padding:0; list-style:none;
+    display:grid; grid-template-columns:1fr 1fr; gap:12px;
+}
+.p-tech{
+    display:flex; align-items:flex-start; gap:14px;
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:var(--radius-md);
+    padding:14px;
+}
+.p-tech b{ display:block; font-weight:600; font-size:15px; margin-bottom:2px; }
+.p-tech span{ display:block; color:var(--ink-soft); font-size:13.5px; line-height:1.5; }
+.tool-icon-text{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:11px;
+    color:#151312;
+}
+.project-actions{ display:flex; flex-wrap:wrap; gap:10px; }
+
+@media (max-width:760px){
+    .project-facts{ grid-template-columns:1fr 1fr; }
+    .gallery, .p-techs{ grid-template-columns:1fr; }
+    .shot-big{ grid-column:auto; }
 }
 
 /* ---------------- TECHNOLOGIES (4 columns, real logos with fallback) ---------------- */
